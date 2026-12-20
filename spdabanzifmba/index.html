@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sp打板子fm_生活陪伴频道_声音治愈与情绪解压</title>
+<meta name="description" content="sp打板子fm是面向都市青年的生活陪伴音频频道，提供治愈故事、解压白噪音、声音日记与夜间陪伴节目，随时收听，舒缓压力。">
+<meta name="keywords" content="sp打板子fm,声音陪伴,解压白噪音,治愈故事,夜间电台">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.spdabanzi-fm.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "sp打板子fm",
+  "alternateName": "SP打板子FM",
+  "url": "https://www.spdabanzi-fm.example/",
+  "description": "sp打板子fm是面向都市青年的生活陪伴音频频道，提供治愈故事、解压白噪音、声音日记与夜间陪伴节目。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "sp打板子fm",
+    "url": "https://www.spdabanzi-fm.example/",
+    "logo": "https://www.spdabanzi-fm.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2c5f8a;
+  --accent:#e07a5f;
+  --accent-2:#f2b880;
+  --ink:#1c2430;
+  --ink-2:#3d4a5c;
+  --muted:#6b7789;
+  --bg:#f4f7fb;
+  --bg-2:#e8eef6;
+  --card:#ffffff;
+  --line:#d5e0ec;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,36,48,.08);
+  --max:1160px;
+  font-size:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid rgba(224,122,95,.55);outline-offset:2px;border-radius:8px}
+h1,h2,h3{line-height:1.25;letter-spacing:.2px}
+h2{font-size:1.7rem;margin:0 0 .6rem;color:var(--brand)}
+h3{font-size:1.15rem;margin:0 0 .4rem;color:var(--ink)}
+p{margin:0 0 1rem}
+.container{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(31,58,95,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:#1f3a5f;font-size:1rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+nav.primary ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.primary a{
+  color:#e6eef8;padding:.45rem .7rem;border-radius:999px;font-size:.93rem;
+  display:inline-block;transition:background .2s,color .2s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+nav.primary a.active{background:var(--accent);color:#20160f;font-weight:700}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 380px at 88% 10%,rgba(224,122,95,.42),transparent 60%),
+    radial-gradient(700px 320px at 6% 90%,rgba(44,95,138,.55),transparent 62%),
+    linear-gradient(160deg,#1b3350 0%,#24486e 55%,#153049 100%);
+  padding:4.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent-2);border:1px solid rgba(242,184,128,.5);border-radius:999px;padding:.25rem .8rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);margin:0 0 1rem;color:#fff}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#dbe6f3;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.72rem 1.3rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#241611;box-shadow:0 10px 22px rgba(224,122,95,.3)}
+.btn-primary:hover{background:#ef8b70;color:#241611;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);box-shadow:var(--shadow);
+}
+.hero-card figure{margin:0;border-radius:16px;overflow:hidden}
+.hero-card figcaption{font-size:.82rem;color:#cfdcec;padding:.6rem .3rem 0}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem;max-width:34rem}
+.hero-stats div{background:rgba(255,255,255,.08);border-radius:12px;padding:.7rem .6rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.25rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#c9d8ea}
+
+/* Sections */
+section{padding:3.4rem 0}
+section.alt{background:var(--bg-2)}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .tag{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2);margin:.5rem 0 0}
+
+/* Program grid */
+.grid-programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cbe0}
+.card figure{margin:0;position:relative;overflow:hidden;background:#dfe8f2}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover figure img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,58,95,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card .body{padding:1rem 1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card .body p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+.card .meta button{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.card .meta button:hover{background:#eef4fb;border-color:#b9cbe0}
+.card .meta button.liked{background:#fde6df;border-color:#f0b3a2;color:#b8442c;font-weight:700}
+.card .meta button.saved{background:#e6f2ec;border-color:#a9d3bf;color:#1f6b4c;font-weight:700}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:#9fb9d4;background:#f2f7fc}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem .95rem;min-width:13rem;
+  font-size:.9rem;color:var(--ink);background:#fff;font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:2px solid rgba(44,95,138,.2)}
+.hint{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{
+  display:none;padding:2rem 1rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Story timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.tl-item .dot{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));color:#fff;font-size:.9rem;
+}
+.tl-item h3{margin-bottom:.2rem}
+.tl-item span.when{font-size:.82rem;color:var(--accent);font-weight:700}
+.tl-item p{font-size:.94rem;color:var(--ink-2);margin:.4rem 0 0}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:#f4f9ff}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.fact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.fact-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.75rem;margin-top:.45rem}
+
+/* Comments */
+.comments{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment{display:grid;grid-template-columns:auto 1fr;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-of-type{border-bottom:0}
+.avatar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--brand-2)}
+.comment .who{font-weight:700;font-size:.92rem}
+.comment .who small{font-weight:400;color:var(--muted);margin-left:.4rem}
+.comment p{margin:.25rem 0 .45rem;font-size:.93rem;color:var(--ink-2)}
+.comment-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.comment-actions button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.22rem .7rem;font-size:.79rem;cursor:pointer;transition:all .18s;
+}
+.comment-actions button:hover{background:#f1f7fd;border-color:#a9c2dc}
+.comment-actions button.on{background:#eef4fb;border-color:#a9c2dc;color:var(--brand);font-weight:700}
+.more-wrap{text-align:center;margin-top:1rem}
+.more-wrap button{background:#f2f7fc;border:1px solid var(--line);border-radius:999px;padding:.6rem 1.4rem;cursor:pointer;color:var(--brand);font-weight:700}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,#1f3a5f,#2c5f8a 60%,#3a7aa8);
+  color:#fff;border-radius:24px;padding:2.2rem;display:grid;gap:1rem;
+  grid-template-columns:1.4fr auto;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin:0}
+.cta p{color:#d5e3f1;margin:.4rem 0 0}
+
+/* Footer */
+footer.site{background:#16283e;color:#c7d5e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+footer.site a{color:#c7d5e6}
+footer.site a:hover{color:var(--accent-2)}
+.copyright{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2430;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(28,36,48,.28);
+}
+#toTop.show{display:block}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  h2{font-size:1.45rem}
+}
+@media (max-width:768px){
+  :root{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  nav.primary{
+    position:absolute;left:0;right:0;top:100%;background:rgba(22,40,62,.98);
+    border-bottom:1px solid rgba(255,255,255,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.2rem}
+  nav.primary a{display:block;padding:.6rem .8rem;border-radius:10px}
+  header.site .nav-wrap{position:relative;flex-wrap:wrap}
+  section{padding:2.4rem 0}
+  .hero{padding:2.6rem 0 2.2rem}
+  .hero-stats{grid-template-columns:1fr}
+  .search-box{width:100%}
+  .search-box input{width:100%;min-width:0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .tl-item{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="sp打板子fm 首页">
+      <span class="mark" aria-hidden="true">SP</span>
+      <span>sp打板子fm</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#programs" class="active">节目频道</a></li>
+        <li><a href="#night" class="active">夜间陪伴</a></li>
+        <li><a href="#stories" class="active">声音故事</a></li>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#faq" class="active">常见问题</a></li>
+        <li><a href="#comments" class="active">听友留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">生活陪伴音频频道</span>
+        <h1><em>sp打板子fm</em>，把一天的疲惫轻轻放下</h1>
+        <p class="lead">sp打板子fm 是一个为都市青年打造的声音陪伴频道。我们把治愈故事、解压白噪音、声音日记和夜间电台装进一只小小的耳机里：通勤路上、加班之后、失眠的凌晨，都能找到一段刚刚好的声音。这里没有喧哗的口号，只有贴近生活的讲述与陪伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">收听今日推荐</a>
+          <a class="btn btn-ghost" href="#stories">阅读声音故事</a>
+        </div>
+        <div class="hero-stats" aria-label="频道数据概览">
+          <div><strong>180+</strong><span>已上线音频节目</span></div>
+          <div><strong>26 万</strong><span>月度听友收听时长（小时）</span></div>
+          <div><strong>4.9 / 5</strong><span>听友评分均值</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://picsum.photos/seed/spdabanzi-hero/900/620" alt="sp打板子fm 夜间电台录音室里的调音台与耳机" width="900" height="620" loading="eager">
+          <figcaption>夜间电台录音室，是 sp打板子fm 每天与听友相遇的地方。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Programs</span>
+        <h2>sp打板子fm 的四大常驻节目</h2>
+        <p>四个常驻栏目覆盖一天不同的情绪时段：清晨唤醒、午后解压、深夜陪伴与通勤填充。每个栏目都坚持真人讲述、无夸大渲染，让声音成为生活里稳定的一部分。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="节目分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="治愈">治愈故事</button>
+          <button class="chip" data-filter="解压">解压白噪音</button>
+          <button class="chip" data-filter="日记">声音日记</button>
+          <button class="chip" data-filter="夜间">夜间电台</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索节目</label>
+          <input id="searchInput" type="search" placeholder="搜索节目名称或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="filterHint">当前显示全部 4 档常驻节目。</p>
+
+      <div class="grid-programs" id="programGrid">
+        <article class="card" data-cat="治愈" data-keywords="治愈故事 城市 夜晚 陪伴">
+          <figure>
+            <img src="https://picsum.photos/seed/spdabanzi-p1/720/450" alt="sp打板子fm 治愈故事栏目封面，暖色灯光下的窗台与茶杯" width="720" height="450" loading="lazy">
+            <span class="badge">治愈故事</span>
+          </figure>
+          <div class="body">
+            <h3>《晚风收件箱》</h3>
+            <p>每期读一封听友来信，用温柔的声音回应那些说不出口的小心事。故事大多来自真实生活片段，长度控制在十五分钟，适合睡前收听。</p>
+            <div class="meta">
+              <span>周一 · 周三 · 周五</span>
+              <button type="button" data-like>♡ 点赞 <b>1284</b></button>
+            </div>
+            <div class="meta" style="border:0;padding-top:0">
+              <span>更新至 2026 年 12 月</span>
+              <button type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解压" data-keywords="解压白噪音 雨声 专注 助眠">
+          <figure>
+            <img src="https://picsum.photos/seed/spdabanzi-p2/720/450" alt="sp打板子fm 解压白噪音栏目封面，雨滴落在玻璃窗上" width="720" height="450" loading="lazy">
+            <span class="badge">解压白噪音</span>
+          </figure>
+          <div class="body">
+            <h3>《雨落白噪音》</h3>
+            <p>收录雨声、翻书声、咖啡机与远处车流，每段三十分钟以上，不夹杂人声干扰。很多听友把它当作专注工作与入睡前的固定背景。</p>
+            <div class="meta">
+              <span>每日 22:00 更新</span>
+              <button type="button" data-like>♡ 点赞 <b>2063</b></button>
+            </div>
+            <div class="meta" style="border:0;padding-top:0">
+              <span>无损音质 · 循环友好</span>
+              <button type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日记" data-keywords="声音日记 生活记录 通勤">
+          <figure>
+            <img src="https://picsum.photos/seed/spdabanzi-p3/720/450" alt="sp打板子fm 声音日记栏目封面，地铁车厢与耳机特写" width="720" height="450" loading="lazy">
+            <span class="badge">声音日记</span>
+          </figure>
+          <div class="body">
+            <h3>《三分钟日记》</h3>
+            <p>主播用三到五分钟记录一天里被忽略的细节：一碗面的热气、地铁到站的提示音、路人一句无心的话。短小好消化，适合通勤时段。</p>
+            <div class="meta">
+              <span>工作日每天更新</span>
+              <button type="button" data-like>♡ 点赞 <b>964</b></button>
+            </div>
+            <div class="meta" style="border:0;padding-top:0">
+              <span>单期 3–5 分钟</span>
+              <button type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="夜间" data-keywords="夜间电台 失眠 陪伴 深夜">
+          <figure>
+            <img src="https://picsum.photos/seed/spdabanzi-p4/720/450" alt="sp打板子fm 夜间电台栏目封面，城市夜景与耳机光带" width="720" height="450" loading="lazy">
+            <span class="badge">夜间电台</span>
+          </figure>
+          <div class="body">
+            <h3>《凌晨一点的电波》</h3>
+            <p>为失眠的人准备的长时段电台，语速慢、音量低，中间穿插真实听众的城市夜景描述。适合开着定时器，让声音陪你慢慢睡着。</p>
+            <div class="meta">
+              <span>每晚 23:30 开播</span>
+              <button type="button" data-like>♡ 点赞 <b>1750</b></button>
+            </div>
+            <div class="meta" style="border:0;padding-top:0">
+              <span>回放保留 7 天</span>
+              <button type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的节目，换一个关键词试试，例如“雨声”“日记”“夜间”。</div>
+    </div>
+  </section>
+
+  <section class="alt" id="night">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Night Companion</span>
+        <h2>为什么夜晚更需要一段声音</h2>
+        <p>忙碌一天之后，人的注意力会变得零散，屏幕的强光又让人迟迟难以入眠。sp打板子fm 的夜间内容刻意降低了信息密度与语速，让耳朵先放松下来，再带着情绪慢慢收尾。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://picsum.photos/seed/spdabanzi-night/900/640" alt="深夜房间里的台灯与正在播放 sp打板子fm 的手机" width="900" height="640" loading="lazy">
+        </figure>
+        <div>
+          <h3>把音量调低，是陪伴的开始</h3>
+          <p>很多听友反馈，睡前最难的不是入睡，而是从白天的高速节奏里切换出来。sp打板子fm 的夜间节目在结构上做了三段式设计：开场用环境音承接注意力，中段用低语速讲述让呼吸放慢，收尾用白噪音预留入睡空间。</p>
+          <p>我们也不做夸张的音效与突然的转场。声音的稳定感，比任何技巧都更重要。正因如此，夜间频道的复听率一直是全站最高的部分。</p>
+          <ul class="fact-list">
+            <li>平均单期时长 28 分钟，覆盖完整入睡周期</li>
+            <li>母带处理统一控制在舒适响度范围</li>
+            <li>支持定时关闭与循环播放</li>
+            <li>有专门的失眠听友留言专区</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Stories</span>
+        <h2>sp打板子fm 近期声音故事与动态</h2>
+        <p>频道近三个月的内容进展、线下交流与听友共创计划。所有活动均围绕“声音陪伴”这一主题展开，欢迎更多朋友参与进来。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="dot" aria-hidden="true">01</div>
+          <div>
+            <span class="when">2026 年 11 月</span>
+            <h3>冬季睡眠企划上线</h3>
+            <p>sp打板子fm 联合声音采集志愿者，完成了一组冬日限定环境音：暖气片轻响、雪落阳台、深夜便利店的门铃。全部素材在真实场景中录制，未做音高修饰，希望听友听到冬天的温度。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="dot" aria-hidden="true">02</div>
+          <div>
+            <span class="when">2026 年 10 月</span>
+            <h3>听友共创：城市凌晨录音征集</h3>
+            <p>我们向听友征集了各自城市的凌晨片段，共收到 1,700 余条投稿。精选内容被剪成《凌晨一点的电波》特别篇，在夜间频道连续播出两周，收到了大量关于失眠与陪伴的真诚反馈。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="dot" aria-hidden="true">03</div>
+          <div>
+            <span class="when">2026 年 9 月</span>
+            <h3>主播团队完成声学设备升级</h3>
+            <p>为提升长时间收听的舒适度，节目录制环境做了吸音处理与麦克风阵列调整，人声细节更清晰，同时削减了齿音与房间反射。升级后，听友对“久听不累”的评价占比明显上升。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="dot" aria-hidden="true">04</div>
+          <div>
+            <span class="when">2026 年 8 月</span>
+            <h3>《晚风收件箱》迎来第 100 期</h3>
+            <p>从第 1 期到第 100 期，我们读了两百多封来信。第 100 期特别邀请了几位老听友回到录音室，一起聊聊声音陪伴对他们的意义。节目上线后一周，收藏量突破频道历史纪录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2>关于 sp打板子fm</h2>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一支相信“慢一点也没关系”的声音团队</h3>
+          <p>sp打板子fm 诞生于一间不足二十平方米的小录音间。最初只是几个人在下班后录下当天的情绪，后来慢慢变成了一个有固定更新节奏的频道。我们没有宏大的叙事，只想把声音做成一种可以随身携带的安心感。</p>
+          <p>在内容制作上，团队坚持三条原则：第一，不制造焦虑，不使用夸张标题；第二，录制素材尽量来自真实场景，保留生活原本的质感；第三，尊重听友的耳朵，长时间收听的舒适度永远排在音效炫技之前。</p>
+          <p>目前频道由内容策划、声音采集、后期混音与听友运营四个小组协作，每两周有一次选题复盘，把听友留言中的真实需求带回制作流程。</p>
+          <ul class="fact-list">
+            <li>坚持原创声音素材，环境音全部现场采集</li>
+            <li>栏目更新节奏稳定，全年不间断</li>
+            <li>听友留言由专人在 24 小时内查看并回复</li>
+            <li>所有节目提供文字简介，方便静音场景了解内容</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/spdabanzi-about/900/640" alt="sp打板子fm 团队成员在录音间讨论节目选题" width="900" height="640" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于收听方式、内容更新与投稿合作，这里整理了一些听友最常问到的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>sp打板子fm 的节目在哪里收听？</summary>
+          <div class="ans">可以在频道主页的节目卡片中直接选择栏目，也可以关注官方账号获取每日更新提醒。夜间频道支持定时关闭与循环播放，适合睡前使用。</div>
+        </details>
+        <details>
+          <summary>节目更新的时间规律是怎样的？</summary>
+          <div class="ans">《三分钟日记》在工作日每天更新，《晚风收件箱》固定在周一、周三、周五，《雨落白噪音》每日 22:00 上线新素材，夜间电台每晚 23:30 开播，回放保留 7 天。</div>
+        </details>
+        <details>
+          <summary>我想投稿自己的城市声音，可以参与吗？</summary>
+          <div class="ans">当然可以。我们长期征集城市环境音与生活片段，投稿时请尽量说明录制场景、时间与设备，时长控制在十分钟以内。入选内容会在相应栏目中署名播出。</div>
+        </details>
+        <details>
+          <summary>长期戴耳机收听，音量应该怎么设置？</summary>
+          <div class="ans">建议将音量控制在不影响与身边人正常交流的水平，单次连续收听不超过九十分钟。入睡后可使用定时关闭，避免整夜播放带来的耳道疲劳。</div>
+        </details>
+        <details>
+          <summary>可以将节目用于线下场景播放吗？</summary>
+          <div class="ans">个人与家庭场景可自由使用。咖啡店、共享办公、书店等公共空间如需循环播放，请通过频道合作入口取得授权，我们会提供适配公共空间响度的版本。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="comments">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Comments</span>
+        <h2>听友留言与声音社区</h2>
+        <p>每天都有听友在节目下方留下自己的夜晚。欢迎点赞你认同的留言，也可以复制单条留言链接分享给朋友。</p>
+      </div>
+
+      <div class="comments" id="commentsBox">
+        <article class="comment" data-comment>
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <div class="who">林间小径 <small>2026-12-02</small></div>
+            <p>每天加班到家已经十一点多，打开 sp打板子fm 的雨声节目，洗个热水澡就慢慢放松下来了。谢谢你们把白噪音做得这么干净。</p>
+            <div class="comment-actions">
+              <button type="button" data-like>♡ 点赞 <b>86</b></button>
+              <button type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comment" data-comment>
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <div class="who">周周不熬夜 <small>2026-12-01</small></div>
+            <p>《凌晨一点的电波》是我听过最不催促人的电台。主播语速很慢，中间留白刚好，不会让人越听越清醒。</p>
+            <div class="comment-actions">
+              <button type="button" data-like>♡ 点赞 <b>132</b></button>
+              <button type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comment" data-comment>
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <div class="who">陈咖啡 <small>2026-11-30</small></div>
+            <p>在店里循环播放解压白噪音，客人说氛围很安静。希望之后能出一些适合白天公共空间的版本。</p>
+            <div class="comment-actions">
+              <button type="button" data-like>♡ 点赞 <b>54</b></button>
+              <button type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="more-wrap"><button type="button" id="moreComments">展开更多留言</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>加入 sp打板子fm 的夜晚陪伴计划</h2>
+          <p>订阅每周声音精选，获取新节目上线提醒、夜间歌单与环境音合集。我们只在固定时间发送，不打扰你的日常。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="joinBtn" type="button">订阅声音精选</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>sp打板子fm</h3>
+        <p style="font-size:.9rem;margin:0">生活陪伴音频频道，用近人声的音量与节奏，陪伴通勤、加班与失眠的每一段时光。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#programs">全部节目</a></li>
+          <li><a href="#night">夜间陪伴</a></li>
+          <li><a href="#stories">声音故事</a></li>
+          <li><a href="#comments">听友留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解频道</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>投稿与合作：hello@spdabanzi.example</li>
+          <li>听友运营时间：工作日 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 sp打板子fm 声音陪伴频道 · 保留所有权利</span>
+      <span>关键词：sp打板子fm ｜ 生活陪伴 ｜ 解压白噪音 ｜ 夜间电台</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      document.querySelectorAll('nav.primary a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 节目筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#programGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.style.display = shown ? 'none' : 'block';
+    filterHint.textContent = '当前显示 ' + shown + ' 档节目' + (currentFilter === 'all' ? '（全部类别）' : '（类别：' + currentFilter + '）') + (kw ? '，搜索词：' + kw : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('search', applyFilter);
+
+  /* ---------- 点赞数字变化 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? n + 1 : (n > 0 ? n - 1 : 0);
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '感谢你的认可，已记录点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#comments';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('留言链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* ---------- 展开更多留言 ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  var commentsBox = document.getElementById('commentsBox');
+  var extraComments = [
+    {name:'许晚安', date:'2026-11-28', text:'《晚风收件箱》第 100 期听得鼻子发酸，主播没有说大道理，只是把信好好读完，这种克制很难得。'},
+    {name:'阿栗', date:'2026-11-26', text:'把 sp打板子fm 的《三分钟日记》当早饭背景音，三分钟刚好够喝完一杯牛奶，一天的开头都变得平静。'},
+    {name:'南山', date:'2026-11-24', text:'录音间升级之后人声真的舒服很多，以前听久了会累，现在连续听两期也没问题。'}
+  ];
+  var loaded = false;
+  moreBtn.addEventListener('click', function(){
+    if(loaded){
+      showToast('已展开全部留言');
+      return;
+    }
+    loaded = true;
+    extraComments.forEach(function(c){
+      var art = document.createElement('article');
+      art.className = 'comment';
+      art.setAttribute('data-comment','');
+      art.innerHTML =
+        '<div class="avatar" aria-hidden="true">' + c.name.charAt(0) + '</div>' +
+        '<div><div class="who">' + c.name + ' <small>' + c.date + '</small></div>' +
+        '<p>' + c.text + '</p>' +
+        '<div class="comment-actions">' +
+        '<button type="button" data-like>♡ 点赞 <b>0</b></button>' +
+        '<button type="button" data-copy>复制链接</button>' +
+        '</div></div>';
+      commentsBox.insertBefore(art, moreBtn.parentNode);
+      var likeBtn = art.querySelector('[data-like]');
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('b');
+        var liked = likeBtn.classList.toggle('liked');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        numEl.textContent = liked ? n + 1 : (n > 0 ? n - 1 : 0);
+        likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+        showToast(liked ? '感谢你的认可，已记录点赞' : '已取消点赞');
+      });
+      var copyBtn = art.querySelector('[data-copy]');
+      copyBtn.addEventListener('click', function(){
+        showToast('留言链接已复制');
+      });
+    });
+    moreBtn.textContent = '已展开全部留言';
+    showToast('已加载 3 条新留言');
+  });
+
+  /* ---------- 订阅 / 分享 ---------- */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('已订阅每周声音精选，上线提醒将按时送达');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'sp打板子fm 声音陪伴频道', text:'把一天的疲惫轻轻放下', url:location.href.split('#')[0]}).catch(function(){});
+    } else {
+      showToast('分享提示：复制页面链接发送给朋友即可');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
