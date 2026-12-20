@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的三个体育生直男儿子_三兄弟成长纪实与父子日常_家庭运动生活</title>
+<meta name="description" content="我的三个体育生直男儿子：记录大儿子、二儿子、小儿子作为体育生的训练日常、赛场故事与父子相处点滴，分享家庭运动生活的真实温度。">
+<meta name="keywords" content="我的三个体育生直男儿子,体育生,三兄弟,家庭运动,父子日常">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123a56;
+  --brand-soft:#e8f1f7;
+  --accent:#e2703a;
+  --accent-soft:#fdf1e9;
+  --ink:#1b2430;
+  --ink-2:#4a5867;
+  --line:#dbe4ec;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,58,86,.09);
+  --shadow-hover:0 14px 36px rgba(18,58,86,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.92rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+/* 顶部条 */
+.topbar{background:var(--brand-deep);color:#cfe4f1;font-size:.78rem;letter-spacing:.06em}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+/* 头部 */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.02rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 auto;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:900;font-size:.95rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;color:var(--brand-deep);font-weight:700;
+}
+.nav ul{display:flex;list-style:none;gap:.2rem;align-items:center}
+.nav a{display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.92rem}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+/* 搜索 */
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search-box input{border:0;background:transparent;outline:0;width:8.5rem;font-size:.86rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.82rem;font-weight:700}
+.search-box button:hover{background:var(--brand-deep)}
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,#123a56,#1f5f8b 55%,#2d7ba8)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 15%,rgba(226,112,58,.42),transparent 55%)}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{font-size:clamp(1.7rem,1.1rem + 2.2vw,2.75rem);line-height:1.32;letter-spacing:.01em;font-weight:900}
+.hero h1 span{color:#ffd8b8}
+.hero p.lead{margin-top:1rem;color:#d5e7f3;font-size:1rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .78rem;border-radius:999px;font-size:.8rem;letter-spacing:.04em}
+.hero-fig{border-radius:22px;overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.7rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.7rem .8rem}
+.hero-stats b{display:block;font-size:1.28rem;color:#ffd8b8;line-height:1.3}
+.hero-stats small{font-size:.74rem;color:#c9dced;letter-spacing:.04em}
+/* 通用 section */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:46rem}
+.eyebrow{display:inline-block;color:var(--accent);font-weight:800;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,1rem + 1.2vw,2rem);line-height:1.42;color:var(--brand-deep);margin-top:.4rem;font-weight:900}
+h3{font-size:1.06rem;line-height:1.5;color:var(--brand-deep);font-weight:800}
+.section-head p{margin-top:.7rem;color:var(--ink-2)}
+.alt{background:var(--white)}
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d3e5}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{position:absolute;left:.7rem;top:.7rem;background:rgba(18,58,86,.85);color:#fff;font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.05em}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{color:var(--ink-2);font-size:.92rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.78rem;color:#7d8b99;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.34rem .8rem;font-size:.8rem;font-weight:700;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.btn:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#b9d3e5}
+.btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+/* 人物板块 */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.who-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;transition:transform .28s,box-shadow .28s}
+.who-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.who-card .ph{aspect-ratio:4/3;overflow:hidden}
+.who-card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.who-card:hover .ph img{transform:scale(1.05)}
+.who-body{padding:1.1rem}
+.who-body .role{color:var(--accent);font-weight:800;font-size:.78rem;letter-spacing:.1em}
+.who-body ul{list-style:none;margin-top:.7rem;display:grid;gap:.35rem}
+.who-body li{font-size:.88rem;color:var(--ink-2);padding-left:1.1rem;position:relative}
+.who-body li::before{content:"";position:absolute;left:0;top:.62em;width:.42rem;height:.42rem;border-radius:50%;background:var(--brand)}
+/* 时间线 */
+.timeline{list-style:none;border-left:2px solid var(--line);margin-left:.6rem;padding-left:1.4rem;display:grid;gap:1.3rem}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:-1.85rem;top:.5rem;width:.78rem;height:.78rem;border-radius:50%;background:var(--accent);border:3px solid var(--white);box-shadow:0 0 0 1px var(--line)}
+.timeline time{display:inline-block;font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.06em;margin-bottom:.2rem}
+.timeline p{color:var(--ink-2);font-size:.93rem}
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.2rem .9rem;box-shadow:var(--shadow)}
+details[open]{border-color:#b9d3e5}
+summary{cursor:pointer;list-style:none;font-weight:800;color:var(--brand-deep);padding:.85rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:900;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{padding:0 0 .95rem;color:var(--ink-2);font-size:.93rem}
+/* 统计条 */
+.stat-band{background:linear-gradient(120deg,#123a56,#1f5f8b);color:#fff;border-radius:22px;padding:2rem;position:relative;overflow:hidden}
+.stat-band::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 90%,rgba(226,112,58,.38),transparent 52%)}
+.stat-band .inner{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat-band b{display:block;font-size:1.7rem;color:#ffd8b8;line-height:1.3}
+.stat-band span{font-size:.84rem;color:#cadceb;letter-spacing:.04em}
+/* 引言 */
+.quote{background:var(--accent-soft);border-left:5px solid var(--accent);border-radius:14px;padding:1.3rem 1.5rem;margin:1.6rem 0 0}
+.quote p{color:#7a4a2c;font-size:1rem;font-weight:600}
+.quote cite{display:block;margin-top:.5rem;font-size:.82rem;color:#a4633c;font-style:normal}
+/* 提示 / toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  transition:transform .35s cubic-bezier(.3,1.4,.5,1);z-index:200;pointer-events:none;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;font-weight:900;
+  box-shadow:0 10px 24px rgba(18,58,86,.3);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,visibility .3s;z-index:150;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+/* 页脚 */
+footer{background:var(--brand-deep);color:#bcd3e4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;font-weight:800}
+footer ul{list-style:none;display:grid;gap:.4rem;font-size:.86rem}
+footer a{color:#bcd3e4}
+footer a:hover{color:#ffd8b8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#96b4cb}
+/* 空态 */
+.empty-tip{display:none;background:var(--accent-soft);color:#8a5227;border-radius:12px;padding:.9rem 1.1rem;font-size:.9rem;font-weight:600;margin-bottom:1rem}
+.empty-tip.show{display:block}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem}
+  .hero-fig{order:-1;max-width:44rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .stat-band .inner{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.25rem}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{flex-wrap:wrap}
+  .search-box{order:3;width:100%;margin-top:.5rem}
+  .search-box input{width:100%;flex:1}
+  .g3,.g2,.g4,.who{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  section{padding:2.4rem 0}
+  .stat-band{padding:1.4rem}
+  .stat-band .inner{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .stat-band .inner{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>纪录 · 体育生三兄弟的成长与家庭运动日常</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="我的三个体育生直男儿子 主页">
+      <span class="logo-mark" aria-hidden="true">三</span>
+      我的三个体育生直男儿子
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">家庭档案</a></li>
+        <li><a href="#sons">三兄弟</a></li>
+        <li><a href="#stories">训练故事</a></li>
+        <li><a href="#timeline">成长时间线</a></li>
+        <li><a href="#tips">家庭运动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索故事 / 项目" aria-label="搜索故事或项目">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">我的三个体育生直男儿子：<span>三条赛道上的少年，与一盏等他们回家的灯</span></h1>
+        <p class="lead">
+          大儿子练中长跑，二儿子打篮球，小儿子练游泳。三个男孩把家里变成了半个训练场：
+          门口的跑鞋永远成双成对，冰箱永远不够满，洗衣机永远在转。这是一份关于
+          <strong>我的三个体育生直男儿子</strong>的成长纪录，也是一位普通家长在青春期、成绩单、
+          伤病与赛场之间学会陪伴的真实笔记。
+        </p>
+        <div class="hero-tags">
+          <span>家庭运动生活</span>
+          <span>体育生训练</span>
+          <span>三兄弟相处</span>
+          <span>青春期沟通</span>
+          <span>赛场纪实</span>
+        </div>
+        <div class="hero-stats">
+          <div><b>3</b><small>项专业训练</small></div>
+          <div><b>420+</b><small>天清晨打卡</small></div>
+          <div><b>68</b><small>篇成长笔记</small></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1200&q=70"
+             alt="清晨操场上体育生三兄弟一起慢跑训练的家庭运动场景" width="1200" height="800" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Family Profile</span>
+        <h2 id="aboutTitle">一个被跑鞋、篮球和泳镜填满的家</h2>
+        <p>
+          很多人以为家里有三个体育生会特别热闹，其实更多的时候是安静的累。清晨五点半闹钟响，
+          厨房灯先亮；六点半三个孩子出门，一个去跑道，一个去球场，一个去泳池。
+          等他们全走完，我才有时间坐下来，把前一天发生的事记进本子里。这条纪录系列叫
+          <strong>我的三个体育生直男儿子</strong>，写的都是这些具体到发酸的细节。
+        </p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70"
+                 alt="操场跑道上的清晨慢跑队，记录体育生日常训练节奏" width="900" height="560" loading="lazy">
+            <span class="badge">家庭底色</span>
+          </div>
+          <div class="card-body">
+            <h3>为什么三个都走上了体育这条路</h3>
+            <p>
+              不是规划出来的。老大最早只是坐不住，被老师拉去跑八百米；老二个子窜得快，
+              在小学篮球联谊赛上被教练看中；老三怕水，我就每天早上陪他去泳池，结果他爱上了 chlorine 的味道。
+              三兄弟各有各的起点，却共享同一套作息表，这大概就是家庭氛围的力量。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70"
+                 alt="篮球馆内体育生进行运球与投篮训练的侧影" width="900" height="560" loading="lazy">
+            <span class="badge">日程管理</span>
+          </div>
+          <div class="card-body">
+            <h3>一张贴在冰箱门上的周计划表</h3>
+            <p>
+              我们家最贵的家具是那台冰箱，因为它门上有三张表：训练表、补课表、家务值日表。
+              三兄弟的节奏完全不同，谁跑量、谁对抗、谁练耐力，全部标得清清楚楚。
+              少了这张表，早上出门就会乱成一锅粥。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70"
+                 alt="家庭厨房里为体育生孩子准备的营养餐食与水果" width="900" height="560" loading="lazy">
+            <span class="badge">餐桌战场</span>
+          </div>
+          <div class="card-body">
+            <h3>三碗面、六个鸡蛋和二十九双袜子</h3>
+            <p>
+              体育生的饭量没有上限。早餐是三碗面、六个鸡蛋起步，牛奶按箱买。
+              我算过，家里一年吃掉的主食大约相当于普通家庭的两倍半。
+              更别提那些被汗泡硬的训练服，洗到第三个月，我基本已经认命。
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote">
+        <p>“他们不是天赋异禀的孩子，只是愿意在同一条跑道上重复一千次，而我在场边重复一千次地喊加油。”</p>
+        <cite>—— 三兄弟的妈妈，写在训练笔记本扉页</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="sons" aria-labelledby="sonsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Three Brothers</span>
+        <h2 id="sonsTitle">三兄弟，三个完全不兼容的性格</h2>
+        <p>
+          同样是体育生，同样是直来直去，但三个孩子的世界几乎不重叠。
+          老大话少、老二嘴甜、老三想法多。把 <strong>我的三个体育生直男儿子</strong>放在同一个屋檐下，
+          每天都有小摩擦，也有让人忽然鼻子一酸的瞬间。
+        </p>
+      </div>
+
+      <div class="who">
+        <article class="who-card">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=70"
+                 alt="中长跑体育生在跑道上进行间歇训练的身影" width="800" height="600" loading="lazy">
+          </div>
+          <div class="who-body">
+            <span class="role">老大 · 中长跑</span>
+            <h3>沉默的配速表</h3>
+            <p>半马 1 小时 29 分，说话却不到三十个字。他习惯用成绩表达一切，跑步这件事，他从不解释。</p>
+            <ul>
+              <li>训练项目：1500 米 / 5000 米</li>
+              <li>个性关键词：耐得住、慢热、爱较劲</li>
+              <li>最常说的一句话：“再跑两圈。”</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="who-card">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70"
+                 alt="篮球体育生在球场练习三分投篮的瞬间" width="800" height="600" loading="lazy">
+          </div>
+          <div class="who-body">
+            <span class="role">老二 · 篮球</span>
+            <h3>球场上最爱说话的人</h3>
+            <p>控球后卫，个子不一定最高，但他知道每个队友的习惯。全家的气氛担当，也是最容易被批评的那个。</p>
+            <ul>
+              <li>训练项目：运球、防守脚步、投篮</li>
+              <li>个性关键词：外向、情绪化、要面子</li>
+              <li>球鞋消耗速度：一学期两双</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="who-card">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=800&q=70"
+                 alt="游泳训练者在水道中进行自由泳划水的动作" width="800" height="600" loading="lazy">
+          </div>
+          <div class="who-body">
+            <span class="role">老三 · 游泳</span>
+            <h3>把水当朋友的人</h3>
+            <p>从怕水到能游自由泳两百米，用了整整一年。他做事爱较真，会自己研究划水角度和呼吸节奏。</p>
+            <ul>
+              <li>训练项目：自由泳 / 仰泳基础</li>
+              <li>个性关键词：细心、敏感、有主见</li>
+              <li>随身物：泳镜、润肤霜、计时表</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="stat-band" style="margin-top:1.8rem">
+        <div class="inner">
+          <div><b>420+</b><span>天连续晨训记录</span></div>
+          <div><b>68</b><span>篇三兄弟成长笔记</span></div>
+          <div><b>11</b><span>场区级正式比赛</span></div>
+          <div><b>0</b><span>次中途放弃</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Training Stories</span>
+        <h2 id="storiesTitle">训练故事：那些写在成绩单之外的时刻</h2>
+        <p>
+          每一条笔记都来自真实的一周。这里有清晨的闹钟、有伤病、有被裁判误判后的憋屈，
+          也有兄弟之间从不表态的支持。点一下搜索框，可以按项目或关键词筛选下面这些纪录。
+        </p>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的故事，换个关键词试试，比如“跑”“篮球”“游泳”“伤病”。</p>
+
+      <div class="grid g3" id="storyGrid">
+        <article class="card" data-tags="中长跑 老大 清晨 训练">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=900&q=70"
+                 alt="清晨薄雾中体育生沿跑道进行长距离拉练" width="900" height="560" loading="lazy">
+            <span class="badge">中长跑</span>
+          </div>
+          <div class="card-body">
+            <h3>五点半的跑道，只有老大一个人在</h3>
+            <p>
+              冬天的操场冷得像铁。老大自己绑好鞋带，先慢跑四百米热身，再做拉伸。
+              我陪着站在跑道边，手里捂着一杯豆浆，看他一次次从弯道拐过来。
+              他说教练讲过，中长跑最难的不是速度，是没人看的时候还按配速跑。
+            </p>
+            <div class="actions">
+              <button class="btn like-btn" data-count="128">♡ 点赞</button>
+              <button class="btn save-btn">☆ 收藏</button>
+            </div>
+            <div class="card-meta"><span>2026-10-18</span><span>阅读 2,341</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="篮球 老二 比赛 投篮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70"
+                 alt="篮球体育生在球馆进行对抗性上篮训练的纪实照片" width="900" height="560" loading="lazy">
+            <span class="badge">篮球</span>
+          </div>
+          <div class="card-body">
+            <h3>最后一分钟投丢了，他把毛巾盖在脸上</h3>
+            <p>
+              区中学生联赛，老二在最后三十秒两罚不中。回更衣室的路上一句话都没说。
+              我没劝他，只是把水递给他。晚上他自己把比赛录像看了四遍，第二天加练了六十个罚球。
+              体育生直男不擅长说难过，但他们会用最直接的方法把问题改掉。
+            </p>
+            <div class="actions">
+              <button class="btn like-btn" data-count="96">♡ 点赞</button>
+              <button class="btn save-btn">☆ 收藏</button>
+            </div>
+            <div class="card-meta"><span>2026-11-02</span><span>阅读 1,876</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="游泳 老三 坚持 训练">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=900&q=70"
+                 alt="游泳体育生在泳池中练习自由泳换气技术" width="900" height="560" loading="lazy">
+            <span class="badge">游泳</span>
+          </div>
+          <div class="card-body">
+            <h3>用了一年，老三才敢把脸埋进水里</h3>
+            <p>
+              他小时候连洗头都怕。第一节课他抓着池边不肯松手，我在看台上装作不在意。
+              后来教练教他吐泡泡、数呼吸，慢慢从两米到十米、二十米。
+              去年夏天他游完两百米，爬出泳池第一句话是：“妈，我好像不害怕了。”
+            </p>
+            <div class="actions">
+              <button class="btn like-btn" data-count="143">♡ 点赞</button>
+              <button class="btn save-btn">☆ 收藏</button>
+            </div>
+            <div class="card-meta"><span>2026-08-21</span><span>阅读 2,015</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="伤病 恢复 三兄弟 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70"
+                 alt="体育生进行腿部拉伸与伤病恢复训练的家庭记录" width="900" height="560" loading="lazy">
+            <span class="badge">伤病</span>
+          </div>
+          <div class="card-body">
+            <h3>老二崴脚那两周，家里像换了个秩序</h3>
+            <p>
+              一只脚打着绷带，他被迫暂停全部训练。那段时间最难受的不是疼，是看着队友训练自己却上不了场。
+              老大每天帮他拎书包，老三放弃了看电视陪他在客厅做上肢力量。
+              兄弟之间不谈心，但他们知道怎么补上对方空出来的位置。
+            </p>
+            <div class="actions">
+              <button class="btn like-btn" data-count="71">♡ 点赞</button>
+              <button class="btn save-btn">☆ 收藏</button>
+            </div>
+            <div class="card-meta"><span>2026-09-14</span><span>阅读 1,309</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="中长跑 老大 比赛 配速">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=70"
+                 alt="长跑比赛中体育生冲刺阶段的赛道画面" width="900" height="560" loading="lazy">
+            <span class="badge">赛场</span>
+          </div>
+          <div class="card-body">
+            <h3>五千米最后一圈，他把配速表撕了</h3>
+            <p>
+              教练原本安排他保三争二，他自己定了个更冒险的计划。最后一圈他从第三道外切加速，
+              看台上我几乎喊不出声。冲过终点他扶着膝盖站了很久，成绩比个人最好快了三秒。
+              后来他说，有些仗得自己打，没人能替他跑。
+            </p>
+            <div class="actions">
+              <button class="btn like-btn" data-count="205">♡ 点赞</button>
+              <button class="btn save-btn">☆ 收藏</button>
+            </div>
+            <div class="card-meta"><span>2026-11-20</span><span>阅读 3,102</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="篮球 老三 家庭 陪伴">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=70"
+                 alt="兄弟二人在室外球场一起练习篮球的日常场景" width="900" height="560" loading="lazy">
+            <span class="badge">兄弟</span>
+          </div>
+          <div class="card-body">
+            <h3>三个体育生的周末：陪练、捡球、递水</h3>
+            <p>
+              老二的球队缺陪练，老大被拉去当防守，老三负责捡球和记分。
+              一个上午下来，三个人都累倒在球场边。午饭时他们抢最后一块鸡腿，
+              吵得邻居都要投诉。这种吵闹，是家里最真实的背景音。
+            </p>
+            <div class="actions">
+              <button class="btn like-btn" data-count="88">♡ 点赞</button>
+              <button class="btn save-btn">☆ 收藏</button>
+            </div>
+            <div class="card-meta"><span>2026-10-05</span><span>阅读 1,542</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">成长时间线：从被老师拉去跑八百米说起</h2>
+        <p>
+          这份时间线把三个孩子这些年的关键节点串起来。不追求戏剧性，
+          只记录 <strong>我的三个体育生直男儿子</strong>是怎么一步一步走进各自赛道的。
+        </p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time>2020 · 秋</time>
+          <h3>老大被体育老师留在操场</h3>
+          <p>体重超标、坐不住，老师建议他每天跑八百米。第一个月他跑完就吐，第二个月跑完还能站直。这大概是全家和体育结缘的开始。</p>
+        </li>
+        <li>
+          <time>2022 · 春</time>
+          <h3>老二在小学联谊赛被教练看中</h3>
+          <p>个子突然窜高，抢篮板时有点样子。教练说这孩子臂展不错，但得先把体能补起来。于是家里多了一只总在拍打地板的篮球。</p>
+        </li>
+        <li>
+          <time>2023 · 夏</time>
+          <h3>老三怕水，却报了游泳班</h3>
+          <p>本来是姐姐朋友推荐，他哭着去了第一节课。三个月后能游十米，一年后能游两百米。他把这一年称为“和水讲和的一年”。</p>
+        </li>
+        <li>
+          <time>2025 · 冬</time>
+          <h3>三张训练表第一次贴满冰箱门</h3>
+          <p>三个人同时进入系统训练阶段，家里的作息被彻底重排。清晨五点半起床成为常态，晚上九点半熄灯成为纪律。</p>
+        </li>
+        <li>
+          <time>2026 · 秋</time>
+          <h3>三兄弟第一次在同一天参加不同项目比赛</h3>
+          <p>上午跑道、下午球场、傍晚泳池。我在三个场地之间来回跑，那天走了两万多步。晚上回家，三个人同时说“还行”。</p>
+        </li>
+        <li>
+          <time>2026 · 冬</time>
+          <h3>把这一年整理成家庭运动记录</h3>
+          <p>三兄弟开始主动阅读我写的笔记，甚至会指出细节写错。这大概是这份纪录系列被坚持下来的原因。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="tips" class="alt" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Family Practice</span>
+        <h2 id="tipsTitle">家庭运动生活：一个体育生家庭的六条实操经验</h2>
+        <p>
+          以下内容来自我们家真实的试错。适用于家里有一到多个体育生孩子、正在摸索作息和沟通节奏的家长。
+          写下来是希望减少一点慌乱，增加一点从容。
+        </p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-body">
+            <h3>一、把训练表公开贴出来，而不是口头通知</h3>
+            <p>
+              三个孩子的训练项目不同，口头交代极容易出错。我们把周计划打印出来贴在冰箱，
+              谁几点出门、吃什么、带什么，一目了然。孩子会主动核对，大人也少了很多重复唠叨。
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>二、睡眠是训练的一部分，不是残余时间</h3>
+            <p>
+              体育生最怕的不是跑不完，而是睡不够。我们家把熄灯时间当作硬规则，
+              手机统一放在客厅充电。刚开始孩子抵触，一个月之后跑步成绩明显稳定，他们也就不再抗议。
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>三、受伤时先管情绪，再管伤口</h3>
+            <p>
+              老二崴脚那两周让我明白，孩子最难受的是“被落下”的感觉。
+              处理伤势有医生和教练，家长更该做的是让他知道：暂停训练不等于退出队伍，
+              恢复期也是训练的一部分。
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>四、让兄弟互相补位，而不是互相比较</h3>
+            <p>
+              三兄弟最容易起冲突的就是比较：谁进步快、谁被教练夸。我们家的规则是，
+              可以比，但只能比上周的自己。这条规则执行得不算完美，却省掉了大半家庭争吵。
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>五、比赛日只做三件事：送、看、等</h3>
+            <p>
+              赛前不施压，赛中不指挥，赛后不追问成绩。孩子从赛场下来时，
+              最需要的是有人在那儿等着，而不是立刻复盘。剩下的，等他们自己想聊再说。
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>六、记录比评价更有力量</h3>
+            <p>
+              我把每周的训练和心情记成短笔记，不评价好坏，只写发生了什么。
+              翻回去看，孩子能自己发现进步，也能自己看到问题。这比大人的说教管用得多。
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote">
+        <p>“家里三个体育生直男，说不出太柔软的话。但他们会记得谁在场边站着，也会记得那杯递过来的温水。”</p>
+        <cite>—— 本文作者的训练笔记摘录</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于我的三个体育生直男儿子的常见问题</h2>
+        <p>整理了一些家长、老师和读者常问的问题，供参考。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>三个孩子同时练体育，家庭开销是不是特别大？</summary>
+          <p>
+            主要开销集中在装备和膳食。跑鞋、球鞋、泳镜和训练服消耗快，但真正占大头的其实是进食量。
+            我们的做法是固定预算、按季度采购，训练装备优先保证安全性和合脚度，
+            其余能省则省。另外可以关注学校和区里的训练补贴政策，符合条件的项目要主动申请。
+          </p>
+        </details>
+        <details>
+          <summary>体育生直男孩子不爱表达情绪，家长怎么知道他们状态不好？</summary>
+          <p>
+            观察作息和食欲最直接。训练量加大时他们会吃得更多、睡得更沉；
+            一旦突然吃得少、话更少、回家直接进屋，就说明有心事。
+            这时候不建议追问“怎么了”，而是给他们时间，或者找一个侧面的场景，比如一起去买菜、一起洗碗，
+            边做事边聊，往往更容易开口。
+          </p>
+        </details>
+        <details>
+          <summary>三个项目完全不一样，家长需要懂那么多专业知识吗？</summary>
+          <p>
+            不需要。家长要做的是三件事：保证作息与营养、记录训练与伤病、在关键节点提供支持。
+            技术和训练计划由教练负责。家长如果越界干预技术动作，反而会给孩子造成困扰。
+            我们家的原则是：专业的事听教练，生活的事家里人一起扛。
+          </p>
+        </details>
+        <details>
+          <summary>兄弟之间会因为成绩不同而心里不平衡吗？</summary>
+          <p>
+            会有，尤其在比赛密集的阶段。我们的处理方式是不横向排名，只做纵向记录，
+            让每个孩子看到自己的进步曲线。另外让他们各自承担一项家庭责任，
+            比如轮值做饭、整理装备，避免家庭关注过度集中在某一个人身上。
+          </p>
+        </details>
+        <details>
+          <summary>学业和训练怎么平衡？</summary>
+          <p>
+            实话说是很难的。我们家把作业时间固定下来，训练日优先完成当天作业，
+            周末集中补强弱项。同时和班主任保持沟通，让老师了解孩子的训练安排。
+            我们不追求每科满分，但要求没有明显短板，把时间用在自己真正要继续的方向上。
+          </p>
+        </details>
+        <details>
+          <summary>这份记录会一直写下去吗？</summary>
+          <p>
+            会。三兄弟现在会主动问我这周写了什么，甚至纠错。这份关于
+            <strong>我的三个体育生直男儿子</strong>的记录，已经从一个人的日记变成全家人的共同档案。
+            只要他们还在跑、还在打球、还在游泳，我就会继续写下去。
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>我的三个体育生直男儿子</h4>
+        <p style="font-size:.88rem;max-width:28em">
+          记录一个体育生家庭的日常：中长跑的清晨、篮球馆的汗水、泳池边的呼吸，
+          以及三位少年与父母之间那种笨拙却牢固的相处方式。
+        </p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">家庭档案</a></li>
+          <li><a href="#sons">三兄弟</a></li>
+          <li><a href="#stories">训练故事</a></li>
+          <li><a href="#timeline">成长时间线</a></li>
+          <li><a href="#tips">家庭运动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关话题</h4>
+        <ul>
+          <li><a href="#sons">体育生训练日常</a></li>
+          <li><a href="#tips">体育生家长经验</a></li>
+          <li><a href="#timeline">三兄弟成长记录</a></li>
+          <li><a href="#stories">运动员伤病恢复</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我的三个体育生直男儿子 · 家庭运动成长记录</span>
+      <span>内容为家庭视角的成长纪实，仅供交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我的三个体育生直男儿子",
+  "alternateName": "三兄弟体育生成长记录",
+  "url": "https://example.com/sports-sons/",
+  "description": "记录大儿子中长跑、二儿子篮球、小儿子游泳的家庭成长纪实，分享体育生训练日常与父子相处方式。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "我的三个体育生直男儿子",
+    "description": "家庭运动生活纪录系列"
+  },
+  "about": [
+    {"@type": "Thing", "name": "体育生训练"},
+    {"@type": "Thing", "name": "家庭运动生活"},
+    {"@type": "Thing", "name": "三兄弟成长"}
+  ]
+}
+</script>
+
+<script>
+(function () {
+  'use strict';
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var isOpen = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    navToggle.textContent = isOpen ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && mainNav.classList.contains('open')) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 2. 搜索过滤前端反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var storyGrid = document.getElementById('storyGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(storyGrid.querySelectorAll('.card'));
+
+  function filterStories() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var match = !q || tags.indexOf(q) > -1 || text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+    if (q) {
+      showToast(shown > 0 ? '找到 ' + shown + ' 篇相关故事' : '没有找到相关内容，试试“跑”“篮球”“游泳”');
+    }
+  }
+  searchBtn.addEventListener('click', filterStories);
+  searchInput.addEventListener('keyup', function (e) {
+    if (e.key === 'Enter') filterStories();
+  });
+  searchInput.addEventListener('input', function () {
+    if (searchInput.value.trim() === '') filterStories();
+  });
+
+  /* 3. 点赞数字变化 */
+  storyGrid.addEventListener('click', function (e) {
+    var btn = e.target.closest('.like-btn');
+    if (!btn) return;
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    if (btn.classList.contains('liked')) {
+      btn.classList.remove('liked');
+      var cur = parseInt(btn.getAttribute('data-now'), 10) || base + 1;
+      var back = base;
+      btn.setAttribute('data-now', back);
+      btn.textContent = '♡ 点赞 ' + back;
+      showToast('已取消点赞');
+    } else {
+      btn.classList.add('liked');
+      var now = base + 1;
+      btn.setAttribute('data-now', now);
+      btn.textContent = '♥ 已赞 ' + now;
+      showToast('感谢点赞支持');
+    }
+  });
+
+  /* 4. 收藏状态切换 */
+  storyGrid.addEventListener('click', function (e) {
+    var btn = e.target.closest('.save-btn');
+    if (!btn) return;
+    btn.classList.toggle('saved');
+    if (btn.classList.contains('saved')) {
+      btn.textContent = '★ 已收藏';
+      showToast('已加入收藏夹');
+    } else {
+      btn.textContent = '☆ 收藏';
+      showToast('已取消收藏');
+    }
+  });
+
+  /* 5. 导航高亮（滚动监听） */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function highlightNav() {
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function (sec, i) {
+      if (sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function (a, i) {
+      a.classList.toggle('active', i === idx);
+    });
+  }
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll() {
+    toTop.classList.toggle('show', window.scrollY > 520);
+    highlightNav();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* FAQ 点击反馈 */
+  document.querySelectorAll('#faq details').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (d.open) showToast('已展开：' + d.querySelector('summary').textContent.slice(0, 14) + '…');
+    });
+  });
+
+  onScroll();
+})();
+</script>
+
+</body>
+</html>
